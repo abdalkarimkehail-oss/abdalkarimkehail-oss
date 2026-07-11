@@ -1,16 +1,29 @@
-## Hi there 👋
+# Abdalkarim Kehail
 
-<!--
-**abdalkarimkehail-oss/abdalkarimkehail-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Front-End Developer | AI & IoT Enthusiast**
 
-Here are some ideas to get you started:
+Software Engineer with a Bachelor's degree in Software Engineering from Applied Science University. Experienced in front-end development, UI/UX, and data analysis through hands-on internship work at 3D-Systems Co.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Led the development of **JoRide** — Jordan's first app-based, IoT-powered self-drive car-sharing platform — as my graduation project.
+
+Certified in **Prompt Engineering (IBM)** and **Microsoft Azure AI Fundamentals**, with a strong interest in AI-assisted development and smart systems.
+
+## Skills
+
+- Front-End Development & UI/UX
+- Data Analysis
+- AI-Assisted Development & Prompt Engineering
+- IoT & Smart Systems
+
+## Certifications
+
+- Prompt Engineering — IBM
+- Microsoft Azure AI Fundamentals
+
+## Featured Project
+
+**JoRide** — Jordan's first app-based, IoT-powered self-drive car-sharing platform (graduation project)
+
+## Links
+
+- Portfolio: https://abdalkarimkehail-oss.github.io/portfolio-/
