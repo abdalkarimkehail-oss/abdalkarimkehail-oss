@@ -3,7 +3,7 @@
 Software Engineer (B.Sc., Applied Science Private University) building cross-platform mobile apps and full-stack systems with Flutter, ASP.NET Core, and SQL. I led development of **JoRide**, an IoT-powered self-drive car-sharing platform, end-to-end across mobile, backend, and data — and I'm certified in Prompt Engineering (IBM) and Microsoft Azure AI Fundamentals, with a growing focus on AI-assisted development.
 
 - 🎓 B.Sc. Software Engineering, Applied Science Private University
-- 🚕 Led development of **JoRide** — Jordan's first app-based, IoT-powered self-drive car-sharing platform, as my graduation project
+- 🚕 Lead Assistant development of **JoRide** — Jordan's first app-based, IoT-powered self-drive car-sharing platform, as my graduation project
 - ☕ Built bilingual **voice-ordering apps** for Costa Coffee and Half Million Coffee (speech-to-text, fuzzy menu matching, TTS confirmation)
 - 🤖 Certified in Prompt Engineering (IBM) and Microsoft Azure AI Fundamentals — interested in AI-assisted development, front-end/UI-UX, and IoT systems
 - 📫 Reach me at [abdalkarimkehail@gmail.com](mailto:abdalkarimkehail@gmail.com)
